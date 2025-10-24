@@ -1,242 +1,303 @@
-# 🏫 Website SMP Mentari Ceria
+# 🏫 SMP Mentari Ceria - Website Sekolah
 
-Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan sekolah dan fitur buku tamu digital untuk SMP Mentari Ceria.
+Platform website informasi sekolah yang modern dan interaktif, dibangun menggunakan Laravel 12. Aplikasi ini menyediakan showcase kegiatan sekolah serta sistem buku tamu digital yang user-friendly.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.2">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-</p>
+---
 
-## 📋 Daftar Isi
+## 📑 Daftar Isi
 
-- [Tentang Aplikasi](#-tentang-aplikasi)
-- [Fitur Utama](#-fitur-utama)
-- [Tech Stack](#-tech-stack)
-- [Persyaratan Sistem](#-persyaratan-sistem)
-- [Instalasi](#-instalasi)
-- [Penggunaan](#-penggunaan)
-- [Struktur Database](#-struktur-database)
-- [Struktur Project](#-struktur-project)
-- [Pengembangan](#-pengembangan)
-- [Testing](#-testing)
-- [Lisensi](#-lisensi)
+- [Overview](#-overview)
+- [Fitur](#-fitur)
+- [Teknologi](#-teknologi)
+- [Requirement](#-requirement)
+- [Instalasi & Setup](#-instalasi--setup)
+- [Menjalankan Aplikasi](#-menjalankan-aplikasi)
+- [Panduan Pengguna](#-panduan-pengguna)
+- [Database Schema](#-database-schema)
+- [Arsitektur Project](#-arsitektur-project)
+- [Testing Guide](#-testing-guide)
+- [Tips Development](#-tips-development)
+- [Security](#-security)
+- [License](#-license)
 
-## 🎯 Tentang Aplikasi
+---
 
-Website SMP Mentari Ceria adalah aplikasi web sederhana yang dibangun dengan Laravel 12 untuk menampilkan informasi dan kegiatan sekolah. Aplikasi ini dilengkapi dengan fitur buku tamu digital yang memungkinkan pengunjung meninggalkan pesan dan kesan mereka.
+## 🎯 Overview
 
-### Fitur Halaman:
+Website SMP Mentari Ceria adalah solusi digital untuk menampilkan aktivitas dan kegiatan sekolah kepada publik. Dengan fitur buku tamu digital, pengunjung dapat memberikan feedback dan kesan mereka secara langsung melalui platform ini.
 
-1. **Halaman Home** - Menampilkan kegiatan-kegiatan terbaru sekolah
-2. **Buku Tamu** - Formulir interaktif untuk pengunjung meninggalkan pesan
+### Highlights
 
-## ✨ Fitur Utama
+- 🚀 **Modern Stack**: Dibangun dengan Laravel 12 & Tailwind CSS 4.0
+- 📱 **Responsive**: Tampil sempurna di desktop, tablet, dan mobile
+- ⚡ **Fast**: Hot Module Replacement dengan Vite 7.0
+- ✨ **Interactive**: Real-time feedback untuk setiap aksi user
+- 🧪 **Well-tested**: 35+ test cases dengan Pest PHP
 
-- ✅ **Tampilan Kegiatan Sekolah** - Showcase kegiatan terbaru dengan card design
-- ✅ **Buku Tamu Digital** - Pengunjung dapat meninggalkan pesan
-- ✅ **Form Validasi** - Validasi input untuk nama, email, dan pesan
-- ✅ **Real-time Feedback** - Notifikasi sukses/error setelah submit
-- ✅ **Responsive Design** - Tampilan optimal di semua device
-- ✅ **Timestamp Relatif** - Menampilkan waktu pesan (e.g., "2 jam yang lalu")
-- ✅ **Modern UI/UX** - Desain clean dengan Tailwind CSS
+---
 
-## 🛠️ Tech Stack
+## ✨ Fitur
+![WhatsApp Image 2025-10-24 at 18 56 56_5f3a13c1](https://github.com/user-attachments/assets/d68530ad-bbd7-4a72-87e3-168f03192e6e)
+![WhatsApp Image 2025-10-24 at 18 58 21_3f33b191](https://github.com/user-attachments/assets/cf98b8d4-19d8-40b3-be84-fc190d2011b7)
+![WhatsApp Image 2025-10-24 at 18 57 11_324c32ba](https://github.com/user-attachments/assets/1364890f-d6de-4301-99fd-ccd81aab77ba)
+
+### 1. Landing Page
+Menampilkan informasi dan kegiatan-kegiatan terbaru sekolah dalam bentuk card design yang menarik dan mudah dipahami.
+
+### 2. Buku Tamu Digital
+- Form pengisian pesan untuk pengunjung
+- Validasi input secara real-time
+- Tampilan pesan dengan timestamp relatif
+- Notifikasi success/error yang informatif
+- Auto-refresh daftar pesan
+
+### 3. Modern UI/UX
+- Clean design dengan Tailwind CSS
+- Smooth animations dan transitions
+- Intuitive navigation
+- Consistent component styling
+
+---
+
+## 🛠 Teknologi
 
 ### Backend
-- **Laravel** 12.x - PHP Framework
-- **PHP** ^8.2 - Programming Language
-- **SQLite** - Database (Development)
-- **Eloquent ORM** - Database Management
+| Teknologi | Versi | Fungsi |
+|-----------|-------|--------|
+| Laravel | 12.x | Core Framework |
+| PHP | 8.2+ | Programming Language |
+| SQLite | - | Database Engine |
+| Eloquent ORM | - | Database Abstraction |
 
 ### Frontend
-- **Blade Templates** - Template Engine
-- **Tailwind CSS** 4.0 - CSS Framework
-- **Vite** 7.0 - Asset Bundler & HMR
-- **Axios** - HTTP Client
+| Teknologi | Versi | Fungsi |
+|-----------|-------|--------|
+| Blade | - | Template Engine |
+| Tailwind CSS | 4.0 | Styling Framework |
+| Vite | 7.0 | Build Tool & HMR |
+| Axios | - | HTTP Requests |
 
 ### Development Tools
-- **Laravel Sail** - Docker Development Environment
-- **Pest PHP** - Testing Framework
-- **Laravel Pint** - Code Style Fixer
-- **Concurrently** - Multi-command Runner
+| Tool | Fungsi |
+|------|--------|
+| Laravel Sail | Docker Environment |
+| Pest PHP | Testing Framework |
+| Laravel Pint | Code Formatter |
+| Concurrently | Process Manager |
 
-## 📦 Persyaratan Sistem
+---
 
-Pastikan sistem Anda memiliki:
+## 📋 Requirement
 
-- **PHP** >= 8.2
-- **Composer** >= 2.x
-- **Node.js** >= 18.x
-- **NPM** atau **Yarn**
-- **SQLite** Extension (biasanya sudah terinstall)
+Pastikan development environment Anda memenuhi spesifikasi berikut:
+```
+✓ PHP 8.2 atau lebih tinggi
+✓ Composer 2.x
+✓ Node.js 18.x atau lebih tinggi
+✓ NPM/Yarn package manager
+✓ SQLite extension (umumnya sudah included di PHP)
+```
 
-## 🚀 Instalasi
+---
 
-### 1. Clone Repository
+## 🚀 Instalasi & Setup
 
+### Step 1: Clone Repository
 ```bash
 git clone https://github.com/adiwp/pbw.git
 cd pbw/2025/smpmentari
 ```
 
-### 2. Install Dependencies
-
+### Step 2: Install Dependencies
 ```bash
-# Install PHP dependencies
+# Install package PHP melalui Composer
 composer install
 
-# Install Node dependencies
+# Install package Node.js
 npm install
 ```
 
-### 3. Setup Environment
-
+### Step 3: Environment Configuration
 ```bash
-# Copy file .env
+# Copy environment file
 cp .env.example .env
 
 # Generate application key
 php artisan key:generate
 ```
 
-### 4. Setup Database
-
+### Step 4: Setup Database
 ```bash
-# Buat file database SQLite (jika belum ada)
+# Buat file database SQLite
 touch database/database.sqlite
 
-# Jalankan migrasi
+# Jalankan migrations
 php artisan migrate
 ```
 
-### 5. Build Assets
-
+### Step 5: Build Assets
 ```bash
-# Development
+# Development mode (dengan HMR)
 npm run dev
 
-# Production
+# Production build
 npm run build
 ```
 
-### 6. Jalankan Aplikasi
+---
 
+## ▶️ Menjalankan Aplikasi
+
+### Opsi 1: Laravel Built-in Server
 ```bash
-# Menggunakan built-in server
+# Start server di port 8000
 php artisan serve
-
-# Atau menggunakan composer script (recommended)
-composer dev
 ```
 
-Aplikasi akan berjalan di: `http://localhost:8000`
+Akses aplikasi di: `http://localhost:8000`
 
-## 💻 Penggunaan
-
-### Menjalankan Development Server
-
-Gunakan composer script untuk menjalankan semua service sekaligus:
-
+### Opsi 2: Composer Script (Recommended)
 ```bash
+# Jalankan semua services sekaligus
 composer dev
 ```
 
 Script ini akan menjalankan:
-- Laravel development server (port 8000)
-- Queue worker
-- Log viewer (Pail)
-- Vite dev server (HMR)
+- ✅ Laravel development server
+- ✅ Queue worker untuk background jobs
+- ✅ Log viewer (Pail) untuk monitoring
+- ✅ Vite dev server dengan HMR
 
-### Akses Aplikasi
+### Available Routes
 
-- **Homepage**: `http://localhost:8000`
-- **Buku Tamu**: `http://localhost:8000/bukutamu`
+| URL | Fungsi |
+|-----|--------|
+| `http://localhost:8000` | Homepage |
+| `http://localhost:8000/bukutamu` | Buku Tamu |
 
-### Menggunakan Buku Tamu
+---
 
-1. Kunjungi halaman Buku Tamu
-2. Isi form dengan:
-   - Nama (required)
-   - Email (required, format email valid)
-   - Pesan (required)
-3. Klik tombol "Kirim Pesan"
-4. Pesan akan muncul di bagian bawah halaman
+## 📖 Panduan Pengguna
 
-## 🗄️ Struktur Database
+### Mengisi Buku Tamu
 
-### Tabel: `pesan_tamus`
+1. **Akses Halaman Buku Tamu**
+   - Navigasi ke `/bukutamu` atau klik menu Buku Tamu
 
-| Column | Type | Constraint |
-|--------|------|------------|
-| id | BIGINT | PRIMARY KEY, AUTO_INCREMENT |
-| nama | VARCHAR(255) | NOT NULL |
-| email | VARCHAR(255) | NOT NULL |
-| pesan | TEXT | NOT NULL |
-| created_at | TIMESTAMP | NULL |
-| updated_at | TIMESTAMP | NULL |
+2. **Lengkapi Form**
+   - **Nama**: Masukkan nama lengkap (wajib diisi, max 255 karakter)
+   - **Email**: Masukkan email valid (wajib diisi, max 255 karakter)
+   - **Pesan**: Tuliskan pesan/kesan Anda (wajib diisi)
 
-### Model Eloquent
+3. **Submit**
+   - Klik tombol "Kirim Pesan"
+   - Sistem akan validasi input Anda
+   - Jika berhasil, pesan akan langsung muncul di daftar
 
+4. **Lihat Pesan**
+   - Pesan terbaru ditampilkan paling atas
+   - Timestamp relatif (contoh: "2 jam yang lalu")
+   - Semua pesan dapat dilihat oleh pengunjung lain
+
+---
+
+## 🗄 Database Schema
+
+### Table: `pesan_tamus`
+
+| Column | Type | Constraints | Deskripsi |
+|--------|------|-------------|-----------|
+| `id` | BIGINT | PRIMARY KEY, AUTO_INCREMENT | ID unik pesan |
+| `nama` | VARCHAR(255) | NOT NULL | Nama pengirim |
+| `email` | VARCHAR(255) | NOT NULL | Email pengirim |
+| `pesan` | TEXT | NOT NULL | Isi pesan |
+| `created_at` | TIMESTAMP | NULLABLE | Waktu pembuatan |
+| `updated_at` | TIMESTAMP | NULLABLE | Waktu update |
+
+### Model: PesanTamu
 ```php
-// app/Models/PesanTamu.php
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
 class PesanTamu extends Model
 {
-    protected $fillable = ['nama', 'email', 'pesan'];
+    protected $fillable = [
+        'nama',
+        'email',
+        'pesan'
+    ];
 }
 ```
 
-## 📁 Struktur Project
+---
 
+## 🏗 Arsitektur Project
 ```
 smpmentari/
-├── app/
-│   ├── Http/
-│   │   └── Controllers/
-│   │       ├── PageController.php       # Halaman statis
-│   │       └── PesanTamuController.php  # CRUD buku tamu
+│
+├── 📂 app/
+│   ├── Http/Controllers/
+│   │   ├── PageController.php          # Controller untuk halaman statis
+│   │   └── PesanTamuController.php     # Controller untuk buku tamu (CRUD)
 │   └── Models/
-│       └── PesanTamu.php                # Model pesan tamu
-├── database/
+│       └── PesanTamu.php               # Model untuk data pesan tamu
+│
+├── 📂 database/
 │   ├── migrations/
-│   │   └── 2025_10_08_015415_create_pesan_tamus_table.php
-│   └── database.sqlite                  # SQLite database
-├── resources/
+│   │   └── 2025_10_08_create_pesan_tamus_table.php
+│   └── database.sqlite                 # SQLite database file
+│
+├── 📂 resources/
 │   ├── views/
 │   │   ├── layouts/
-│   │   │   ├── app.blade.php           # Main layout
+│   │   │   ├── app.blade.php          # Main layout template
 │   │   │   └── partials/
-│   │   │       ├── header.blade.php    # Header/Navigation
-│   │   │       └── footer.blade.php    # Footer
-│   │   ├── home.blade.php              # Homepage
+│   │   │       ├── header.blade.php   # Header component
+│   │   │       └── footer.blade.php   # Footer component
+│   │   ├── home.blade.php             # Halaman utama
 │   │   └── bukutamu/
-│   │       └── index.blade.php         # Buku tamu page
+│   │       └── index.blade.php        # Halaman buku tamu
 │   ├── css/
-│   │   └── app.css                     # Tailwind CSS
+│   │   └── app.css                    # Tailwind CSS styles
 │   └── js/
-│       └── app.js                      # JavaScript entry
-├── routes/
-│   └── web.php                         # Web routes
-├── composer.json                       # PHP dependencies
-├── package.json                        # Node dependencies
-├── vite.config.js                      # Vite configuration
-└── README.md                           # Dokumentasi
+│       └── app.js                     # JavaScript entry point
+│
+├── 📂 routes/
+│   └── web.php                        # Web routes definition
+│
+├── 📂 tests/
+│   ├── Feature/                       # Feature tests (14 tests)
+│   └── Unit/                          # Unit tests (19 tests)
+│
+├── 📄 composer.json                   # PHP dependencies
+├── 📄 package.json                    # Node.js dependencies
+├── 📄 vite.config.js                  # Vite configuration
+└── 📄 README.md
 ```
 
-## 🔧 Pengembangan
+### Routing Architecture
 
-### Routes
-
+**File**: `routes/web.php`
 ```php
-// routes/web.php
-Route::get('/', [PageController::class, 'home']);
-Route::get('/bukutamu', [PesanTamuController::class, 'index']);
-Route::post('/bukutamu', [PesanTamuController::class, 'store']);
+use App\Http\Controllers\PageController;
+use App\Http\Controllers\PesanTamuController;
+
+// Halaman statis
+Route::get('/', [PageController::class, 'home'])
+    ->name('home');
+
+// Buku tamu routes
+Route::get('/bukutamu', [PesanTamuController::class, 'index'])
+    ->name('bukutamu.index');
+
+Route::post('/bukutamu', [PesanTamuController::class, 'store'])
+    ->name('bukutamu.store');
 ```
 
-### Controllers
+### Controller Logic
 
-**PageController** - Menangani halaman statis:
+**PageController**: Menangani halaman informasi
 ```php
 public function home()
 {
@@ -244,13 +305,16 @@ public function home()
 }
 ```
 
-**PesanTamuController** - Menangani buku tamu:
+**PesanTamuController**: Menangani logic buku tamu
 ```php
-// Menampilkan form dan daftar pesan
+// Menampilkan halaman buku tamu
 public function index()
 {
     $daftar_pesan = PesanTamu::latest()->get();
-    return view('bukutamu.index', ['daftar_pesan' => $daftar_pesan]);
+    
+    return view('bukutamu.index', [
+        'daftar_pesan' => $daftar_pesan
+    ]);
 }
 
 // Menyimpan pesan baru
@@ -261,144 +325,113 @@ public function store(Request $request)
         'email' => 'required|email|max:255',
         'pesan' => 'required|string',
     ]);
-    
+
     PesanTamu::create($validated);
-    return redirect('/bukutamu')->with('success', 'Pesan Anda telah terkirim!');
+
+    return redirect('/bukutamu')
+        ->with('success', 'Pesan Anda telah terkirim!');
 }
 ```
 
-### Menambah Kegiatan Baru
+---
 
-Edit file `resources/views/home.blade.php` dan tambahkan card baru:
+## 🧪 Testing Guide
 
-```blade
-<div class="bg-white rounded-lg shadow-lg p-6">
-    <h3 class="text-xl font-semibold mb-2">Judul Kegiatan</h3>
-    <p class="text-gray-700">Deskripsi kegiatan...</p>
-</div>
-```
-
-## 🧪 Testing
-
-Aplikasi ini menggunakan **Pest PHP** sebagai testing framework dengan coverage lengkap untuk fitur Buku Tamu.
-
-### Menjalankan Tests
-
-```bash
-# Menjalankan semua tests
-php artisan test
-
-# Atau menggunakan composer
-composer test
-
-# Menggunakan Pest langsung
-./vendor/bin/pest
-
-# Menjalankan test spesifik
-php artisan test --filter=PesanTamuTest
-
-# Menjalankan hanya Feature tests
-php artisan test tests/Feature
-
-# Menjalankan hanya Unit tests
-php artisan test tests/Unit
-```
+Aplikasi ini dilengkapi dengan comprehensive test suite menggunakan **Pest PHP**.
 
 ### Test Coverage
-
-#### **Feature Tests** (`tests/Feature/PesanTamuTest.php`)
-
-Test yang menguji keseluruhan flow aplikasi:
-
-✅ **Akses Halaman**
-- Halaman buku tamu dapat diakses
-- View dan data ditampilkan dengan benar
-
-✅ **CRUD Operations**
-- Dapat menyimpan pesan tamu dengan data valid
-- Dapat menampilkan daftar pesan tamu
-- Pesan ditampilkan berurutan dari yang terbaru
-
-✅ **Validasi Form**
-- Validasi nama wajib diisi
-- Validasi email wajib diisi
-- Validasi email harus format yang benar
-- Validasi pesan wajib diisi
-- Validasi maksimal panjang nama (255 karakter)
-- Validasi maksimal panjang email (255 karakter)
-
-✅ **Edge Cases**
-- Old input tetap ada setelah validasi gagal
-- Form menampilkan pesan kosong jika belum ada data
-- Dapat mengirim pesan dengan nama yang mengandung karakter khusus
-- Dapat mengirim pesan dengan teks panjang
-
-**Total: 14 Feature Tests**
-
-#### **Unit Tests** (`tests/Unit/PesanTamuTest.php`)
-
-Test yang menguji Model secara isolated:
-
-✅ **Model Properties**
-- Model adalah instance dari Eloquent Model
-- Fillable attributes terdefinisi dengan benar
-- Model memiliki table name yang benar
-- Model memiliki primary key yang benar
-
-✅ **Mass Assignment**
-- Model memiliki atribut nama yang dapat diisi
-- Model memiliki atribut email yang dapat diisi
-- Model memiliki atribut pesan yang dapat diisi
-- Model dapat menggunakan fill method
-- Model dapat membuat instance dengan constructor array
-
-✅ **Attribute Management**
-- Model dapat set individual attributes
-- Model dapat get attributes dengan method getAttribute
-- Model dapat set attributes dengan method setAttribute
-
-✅ **Data Types & Length**
-- Model dapat menyimpan nama dengan panjang 255 karakter
-- Model dapat menyimpan email dengan format panjang
-- Model dapat menyimpan pesan dengan teks yang sangat panjang
-- Model dapat menyimpan karakter khusus dalam nama
-- Model dapat menyimpan unicode characters
-
-✅ **Serialization**
-- Model dapat mengkonversi ke array
-- Model dapat mengkonversi ke JSON
-
-**Total: 19 Unit Tests**
-
-### Test Statistics
-
 ```
-Tests:    35 passed (84 assertions)
-Duration: ~1.3s
+✅ Feature Tests: 14 passed
+✅ Unit Tests: 19 passed
+✅ Total Assertions: 84
+✅ Execution Time: ~1.3s
 ```
 
-### Membuat Test Baru
-
+### Menjalankan Tests
 ```bash
-# Membuat feature test
-php artisan make:test NamaTest
+# Run semua tests
+php artisan test
 
-# Membuat unit test
-php artisan make:test NamaTest --unit
+# Atau via Composer
+composer test
 
-# Membuat test dengan Pest
-php artisan make:test NamaTest --pest
+# Menggunakan Pest CLI
+./vendor/bin/pest
+
+# Run test spesifik
+php artisan test --filter=PesanTamuTest
+
+# Run berdasarkan tipe
+php artisan test tests/Feature      # Feature tests only
+php artisan test tests/Unit         # Unit tests only
 ```
 
-### Contoh Test Case
+### Feature Tests (14 Tests)
 
-**Feature Test Example:**
+#### ✅ Page Access Tests
+- Buku tamu page dapat diakses
+- View terdisplay dengan benar
+- Data di-passing ke view dengan benar
+
+#### ✅ CRUD Tests
+- Menyimpan pesan dengan data valid
+- Menampilkan list semua pesan
+- Pesan ter-sort dari yang terbaru
+
+#### ✅ Form Validation Tests
+- Nama wajib diisi
+- Email wajib diisi
+- Email harus format valid
+- Pesan wajib diisi
+- Nama maksimal 255 karakter
+- Email maksimal 255 karakter
+
+#### ✅ Edge Case Tests
+- Old input persist setelah validasi error
+- Handle empty message list
+- Support special characters dalam nama
+- Support long text dalam pesan
+
+### Unit Tests (19 Tests)
+
+#### ✅ Model Properties
+- Instance dari Eloquent Model
+- Fillable attributes defined correctly
+- Table name sesuai
+- Primary key configured
+
+#### ✅ Mass Assignment
+- Attribute `nama` fillable
+- Attribute `email` fillable
+- Attribute `pesan` fillable
+- Support `fill()` method
+- Constructor dengan array
+
+#### ✅ Attribute Management
+- Set individual attributes
+- Get attributes dengan `getAttribute()`
+- Set attributes dengan `setAttribute()`
+
+#### ✅ Data Types & Length
+- Support nama 255 characters
+- Support email format panjang
+- Support pesan sangat panjang
+- Support karakter khusus
+- Support unicode characters
+
+#### ✅ Serialization
+- Convert to array
+- Convert to JSON
+
+### Contoh Test Code
+
+**Feature Test**:
 ```php
 test('dapat menyimpan pesan tamu dengan data yang valid', function () {
     $data = [
         'nama' => 'John Doe',
         'email' => 'john@example.com',
-        'pesan' => 'Terima kasih!',
+        'pesan' => 'Terima kasih atas pelayanannya!',
     ];
 
     $response = $this->post('/bukutamu', $data);
@@ -409,10 +442,11 @@ test('dapat menyimpan pesan tamu dengan data yang valid', function () {
 });
 ```
 
-**Unit Test Example:**
+**Unit Test**:
 ```php
 test('fillable attributes terdefinisi dengan benar', function () {
-    $fillable = (new PesanTamu())->getFillable();
+    $model = new PesanTamu();
+    $fillable = $model->getFillable();
 
     expect($fillable)->toContain('nama');
     expect($fillable)->toContain('email');
@@ -420,105 +454,165 @@ test('fillable attributes terdefinisi dengan benar', function () {
 });
 ```
 
-## 📝 Commands Yang Tersedia
+### Membuat Test Baru
+```bash
+# Feature test
+php artisan make:test NamaTestBaru
+
+# Unit test
+php artisan make:test NamaTestBaru --unit
+
+# Pest test
+php artisan make:test NamaTestBaru --pest
+```
+
+---
+
+## 💡 Tips Development
 
 ### Composer Scripts
-
 ```bash
-composer setup      # Setup lengkap aplikasi
-composer dev        # Jalankan development environment
-composer test       # Jalankan test suite
+composer setup    # Setup awal aplikasi (install + migrate)
+composer dev      # Jalankan development environment
+composer test     # Run test suite
 ```
 
 ### Artisan Commands
-
 ```bash
-php artisan serve           # Start development server
-php artisan migrate         # Run migrations
-php artisan migrate:fresh   # Drop all tables and re-run migrations
-php artisan db:seed         # Run seeders
-php artisan route:list      # List all routes
-php artisan make:controller # Create controller
-php artisan make:model      # Create model
-php artisan make:migration  # Create migration
+# Server & Development
+php artisan serve                    # Start dev server
+php artisan route:list               # List semua routes
+php artisan config:cache             # Cache configuration
+php artisan config:clear             # Clear config cache
+
+# Database
+php artisan migrate                  # Run migrations
+php artisan migrate:fresh            # Reset database
+php artisan migrate:rollback         # Rollback migration
+php artisan db:seed                  # Run seeders
+
+# Code Generation
+php artisan make:controller NamaController
+php artisan make:model NamaModel
+php artisan make:migration create_nama_table
+php artisan make:seeder NamaSeeder
 ```
 
 ### NPM Scripts
-
 ```bash
-npm run dev    # Start Vite dev server
-npm run build  # Build for production
+npm run dev       # Start Vite dev server (HMR enabled)
+npm run build     # Build untuk production
+npm run preview   # Preview production build
 ```
 
-## 🎨 Kustomisasi
+### Kustomisasi Styling
 
-### Mengubah Warna Tema
-
-Edit file `resources/css/app.css` dan sesuaikan konfigurasi Tailwind:
-
+Edit `resources/css/app.css`:
 ```css
 @theme {
-    /* Tambahkan custom colors */
+    /* Custom color palette */
+    --color-primary: #3b82f6;
+    --color-secondary: #10b981;
+    
+    /* Custom spacing */
+    --spacing-custom: 3.5rem;
 }
 ```
 
-### Mengubah Logo/Nama Sekolah
+### Mengubah Branding
 
-Edit file `resources/views/layouts/partials/header.blade.php`:
-
-```blade
-<a href="{{ url('/') }}" class="text-2xl font-bold text-blue-600">
+Edit `resources/views/layouts/partials/header.blade.php`:
+```php
+<a href="{{ url('/') }}" class="text-2xl font-bold">
     Nama Sekolah Anda
 </a>
 ```
 
+### Menambah Kegiatan Baru
+
+Edit `resources/views/home.blade.php`:
+```html
+<div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+    <h3 class="text-xl font-semibold mb-2 text-gray-800">
+        Judul Kegiatan Baru
+    </h3>
+    <p class="text-gray-600">
+        Deskripsi singkat tentang kegiatan...
+    </p>
+</div>
+```
+
+---
+
 ## 🔒 Security
 
-- CSRF Protection aktif pada semua form
-- Validasi input pada semua request
-- SQL Injection protection dengan Eloquent ORM
-- XSS Protection dengan Blade templating
+Aplikasi ini menerapkan best practices security:
+
+- ✅ **CSRF Protection**: Token CSRF pada semua form submissions
+- ✅ **Input Validation**: Validasi ketat pada semua user input
+- ✅ **SQL Injection Prevention**: Menggunakan Eloquent ORM & prepared statements
+- ✅ **XSS Protection**: Blade templating auto-escape output
+- ✅ **Mass Assignment Protection**: Fillable attributes terdefinisi
+- ✅ **Environment Variables**: Credentials disimpan di `.env` (not tracked)
+
+---
 
 ## 🐛 Troubleshooting
 
-### Error: Database tidak ditemukan
+### Database Permission Error
+```bash
+chmod -R 775 storage bootstrap/cache
+```
 
+### SQLite File Not Found
 ```bash
 touch database/database.sqlite
 php artisan migrate
 ```
 
-### Error: Permission denied pada storage
-
-```bash
-chmod -R 775 storage bootstrap/cache
-```
-
-### Error: Vite dev server tidak jalan
-
+### NPM Dependencies Error
 ```bash
 rm -rf node_modules package-lock.json
 npm install
 npm run dev
 ```
 
-## 📚 Referensi
+### Vite Server Not Running
 
-- [Laravel Documentation](https://laravel.com/docs)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [Pest PHP Documentation](https://pestphp.com/docs)
-- [Vite Documentation](https://vite.dev)
-
-## 👥 Kontributor
-
-- **Developer**: Adi Wahyu ([@adiwp](https://github.com/adiwp))
-
-## 📄 Lisensi
-
-Aplikasi ini menggunakan framework Laravel yang berlisensi [MIT license](https://opensource.org/licenses/MIT).
+Pastikan port 5173 tidak digunakan atau edit `vite.config.js`:
+```js
+export default defineConfig({
+    server: {
+        port: 3000  // Ganti port
+    }
+});
+```
 
 ---
 
-<p align="center">
-Made with ❤️ for SMP Mentari Ceria
-</p>
+## 👨‍💻 Developer
+
+**Adi Wahyu**  
+GitHub: [@adiwp](https://github.com/adiwp)
+
+---
+
+## 📄 License
+
+Aplikasi ini menggunakan framework Laravel yang berlisensi [MIT License](https://opensource.org/licenses/MIT).
+
+Anda bebas untuk:
+- ✅ Menggunakan secara komersial
+- ✅ Memodifikasi source code
+- ✅ Mendistribusikan
+- ✅ Menggunakan secara private
+
+---
+
+<div align="center">
+
+**Made with ❤️ for SMP Mentari Ceria**
+
+⭐ Star repo ini jika Anda merasa terbantu!
+
+</div>
