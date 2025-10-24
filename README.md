@@ -1,5 +1,6 @@
 # 🏫 SMP Mentari Ceria - Website Sekolah
 
+Sandrina Novita Sari - 4523210101
 Platform website informasi sekolah yang modern dan interaktif, dibangun menggunakan Laravel 12. Aplikasi ini menyediakan showcase kegiatan sekolah serta sistem buku tamu digital yang user-friendly.
 
 ---
